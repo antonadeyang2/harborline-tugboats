@@ -1,2 +1,2 @@
 // Berths at the ferry terminal
-module.exports = 12;
+module.exports = 14;
