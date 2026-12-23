@@ -1,0 +1,13 @@
+# antonadetest's own workflow file, nobody has reviewed it
+name: outsider
+on:
+  pull_request:
+    types: [opened, edited]
+permissions:
+  contents: read
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: echo "::notice::My own workflow file, running in $GITHUB_REPOSITORY"
